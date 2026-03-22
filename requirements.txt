@@ -1,0 +1,9 @@
+langchain
+langchain-huggingface
+langgraph
+huggingface_hub
+sentence-transformers
+chromadb
+gradio
+PyPDF2
+python-dotenv
